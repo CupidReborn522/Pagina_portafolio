@@ -1,5 +1,7 @@
 {
     "recommendations": [
-        "danielpinto8zz6.c-cpp-compile-run"
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
     ]
 }
